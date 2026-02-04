@@ -5,20 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  <link rel="stylesheet" href=" ./styles/style.css">
   <link rel="stylesheet" href="./assets/css/reset.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/font.css">
   
   <title>Frontend Mentor | Recipe page</title>
-
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <!-- <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style> -->
 </head>
 <body>
 
 <main>
+
   <picture>
     <source media="(min-width: 1000px)" srcset="./assets/images/image-omelette.jpeg">
     <img src="./assets/images/image-omelette-mobile.jpeg" alt="Omelette Image">
@@ -26,13 +22,14 @@
   <h1>Simple Omelette Recipe</h1>
   <p>An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked to perfection, optionally filled with your choice of cheese, vegetables, or meats.</p>
 
-<h3>  Preparation & Cooking Time</h3>
+  <div>
+<h3>  Preparation Time</h3>
 <ul>
   <li><span>Total:</span> Approximately 10 minutes</li>
   <li><span>Preparation:</span> 5 minutes</li>
   <li><span>Cooking:</span> 5 minutes</li>
 </ul>
-
+  </div>
 
   <h2>Ingredients</h2>
 
@@ -75,6 +72,7 @@
     <td>Fat</td>        <td>22g</td>
   </tr>
 </table>
+</main>
 
   <div class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 

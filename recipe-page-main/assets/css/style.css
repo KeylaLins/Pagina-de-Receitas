@@ -1,0 +1,55 @@
+body{
+  background-color: hsl(30, 54%, 90%);
+  font-family: "textos", sans-serif;
+  color: hsl(30, 10%, 34%);
+  font-weight: 400;
+}
+
+main{
+  background-color: hsl(0, 0%, 100%);
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+img{
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+h1{
+  font-family:"titulo", serif;
+  font-size: 3.8em;
+  margin: 20px 0;
+  color: hsl(24, 5%, 18%);
+}
+
+p, li{
+  font-size: 1.5em;
+}
+
+div{
+  padding: 24px 30px;
+  margin: 36px 0;
+  background-color: hsl(330, 100%, 98%);
+}
+
+h3{
+  color: hsl(332, 51%, 32%);
+  font-weight: 600;
+  font-size: 1.8em;
+}
+
+span{
+  color: hsl(332, 51%, 32%);
+  font-weight: 600;
+}
+
+li{
+margin: 16px 0;
+list-style: square;
+    list-style-position: inside;
+
+}
